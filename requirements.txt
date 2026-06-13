@@ -1,0 +1,20 @@
+# Base LangChain Framework & Utilities
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.1.0
+langchainhub>=0.1.20
+
+# Ecosystem Provider Plugins
+langchain-openai>=0.1.0
+langchain-google-genai>=2.0.0
+
+# Vector Store & Storage Engines
+langchain-chroma>=0.1.0
+chromadb>=0.5.0
+
+# Document Parsers
+pypdf>=4.0.0
+
+# Environmental Variable Management
+python-dotenv>=1.0.0

@@ -29,7 +29,7 @@ vectorstore = Chroma(
 retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
 
 # 3. Initialize OpenAI Chat Model (Using cost-efficient, high-speed gpt-4o-mini)
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.3)
+llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7)
 
 # 4. Define the Prompt Layout
 system_prompt = (

@@ -5,3 +5,9 @@ chroma_cb/*
 .antigravitycli
 .antigravitycli/*
 
+*/__pycache__*
+
+*.png
+*.txt
+*.pdf
+*/pdf_vector_db/*

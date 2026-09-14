@@ -2,15 +2,7 @@
 set -euo pipefail
 
 if [ $# -lt 1 ]; then
-    echo "Usage: $0 <path-to-folder-with-pdfs> [output-directory]"
-    exit 1
-fi
-
-INPUT_DIR="$1"
-OUTPUT_DIR="${2:-}"
-
-if [ ! -d "$INPUT_DIR" ]; then
-    echo "Error: '$INPUT_DIR' is not a directory."
+    echo "Usage: $0 <path-to-folder-with-documents> [output-directory] [--force]"
     exit 1
 fi
 
@@ -32,4 +24,4 @@ source "$VENV_DIR/bin/activate"
 pip install -q -r "$SCRIPT_DIR/requirements.txt"
 
 export PYTHONPATH="$SCRIPT_DIR${PYTHONPATH:+:$PYTHONPATH}"
-python3 -m pdf_to_okf.parser "$INPUT_DIR" ${OUTPUT_DIR:+"$OUTPUT_DIR"}
+python3 -m pdf_to_okf.parser "$@"
